@@ -3,164 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="How Lingo handles your library, support messages and privacy requests.">
 <title>Lingo Privacy Policy</title>
 <style>
 :root { color-scheme: light dark; --bg:#ffffff; --fg:#1d1d1f; --muted:#6e6e73; --link:#0066cc; --rule:#d2d2d7; }
 @media (prefers-color-scheme: dark) { :root { --bg:#111113; --fg:#f5f5f7; --muted:#a1a1a6; --link:#4da3ff; --rule:#3a3a3c; } }
-body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:1.0625rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+main { max-width:720px; margin:0 auto; padding:32px 16px 24px; }
 h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
-h2 { font-size:1.4rem; margin:2.2em 0 .6em; }
-h3 { font-size:1.1rem; margin:1.6em 0 .4em; }
-a { color:var(--link); overflow-wrap:anywhere; }
-ul { padding-left:1.3em; }
-li { margin:.25em 0; }
-table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.94em; }
-th, td { border:1px solid var(--rule); padding:.5em .6em; text-align:left; vertical-align:top; }
+h2 { font-size:1.4rem; line-height:1.3; margin:2em 0 .6em; }
+p { margin:0 0 1em; }
+a { color:var(--link); overflow-wrap:anywhere; text-underline-offset:.2em; }
+a:focus-visible { outline:2px solid var(--link); outline-offset:4px; border-radius:2px; }
+.effective { color:var(--muted); }
+.page-footer { max-width:688px; margin:0 auto; padding:24px 0 40px; border-top:1px solid var(--rule); color:var(--muted); font-size:.9375rem; }
+.footer-title { font-weight:600; margin-bottom:.5em; }
+.page-footer nav a { display:inline-flex; align-items:center; min-height:44px; }
+@media (max-width:720px) { .page-footer { margin-left:16px; margin-right:16px; } }
 </style>
 </head>
 <body>
-<main>
+<main id="policy">
 <h1>Lingo Privacy Policy</h1>
-<p>Effective date: 3 November 2026</p>
-<p>Lingo ("the app") is an app for capturing and reviewing English words, expressions and example sentences. It is developed by Nawaf Alnuayri ("I", "me"). This policy explains:</p>
-<ul>
-  <li>what information the app handles on your device and in your iCloud;</li>
-  <li>what happens when you choose to share something from Lingo;</li>
-  <li>what information I may receive through Apple's TestFlight service or when you email me;</li>
-  <li>what you can do about it.</li>
-</ul>
-<h2>The short version</h2>
-<ul>
-  <li>Lingo has <strong>no accounts or sign-in</strong>, <strong>no advertising</strong>, <strong>no tracking</strong> and <strong>no in-app analytics SDK</strong>.</li>
-  <li>What you save in Lingo is stored on your device. If your library is set up to sync with iCloud, it is also stored in <strong>your own private iCloud database</strong>. Lingo itself does not send your saved content to me or to any server I operate.</li>
-  <li>Something you save leaves Lingo only when iCloud syncs it or when you choose to send it, for example in an email, a backup file or a recap image.</li>
-  <li>If you test a beta version through TestFlight, Apple automatically shares crash logs and usage information with me. Any feedback you choose to send also reaches me.</li>
-  <li>I do not sell your information or use it for advertising.</li>
-</ul>
-<h3>Where your information goes</h3>
-<table>
-  <thead><tr><th>Place</th><th>What is there</th><th>Who can reach it</th></tr></thead>
-  <tbody>
-    <tr><td><strong>Your device</strong></td><td>Your library, learning activity, settings, widget data and text waiting from the Share Extension</td><td>You, and anyone using your device. Widgets show some of it on your Home Screen</td></tr>
-    <tr><td><strong>Your private iCloud</strong></td><td>Your library and learning activity, when sync is on</td><td>You, through Lingo on devices signed in to the same Apple Account. Apple stores it. It is not visible to me</td></tr>
-    <tr><td><strong>Wherever you send it</strong></td><td>Backup files, recap images and emails you choose to send</td><td>Whoever you save or send them to, and the services you use to do it</td></tr>
-    <tr><td><strong>Me</strong></td><td>Emails you send me, and the TestFlight information described in Part 2</td><td>Me. Apple also holds its own TestFlight records</td></tr>
-  </tbody>
-</table>
-<h2>Part 1: Information handled inside Lingo</h2>
-<h3>What you create in the app</h3>
-<p>Lingo stores the content you create and your learning activity so the app can work:</p>
-<ul>
-  <li><strong>Your library:</strong> the words, expressions and other items you save, including their meanings, second meanings, examples, your personal examples, notes, source names, tags and collections. It also includes items you add from Lingo's built-in catalog.</li>
-  <li><strong>Learning activity:</strong> your review and practice history (ratings, dates and next-review intervals), the days you studied (used for your streak), which item was shown as your Word of the Day each day, and the stamps you have earned. Study days and Word of the Day entries record the date and your device's time zone.</li>
-  <li><strong>Drafts and edit history:</strong> words you have started but not finished, and earlier versions of fields you changed, which Lingo keeps so that changes stay consistent across your devices.</li>
-</ul>
-<h3>Where it is stored</h3>
-<p><strong>On your device.</strong> Your library and activity are stored on your device. If you back up your device with iCloud Backup or to a computer, Apple's device backup can include this data.</p>
-<p><strong>In iCloud, when your library is set up to sync.</strong> If your library is set up to sync and you are signed in to iCloud, Lingo also stores it in your private iCloud database using Apple's CloudKit service, so it can sync across devices signed in to the same Apple Account.</p>
-<ul>
-  <li>Apple stores and handles this data under Apple's own privacy policy.</li>
-  <li>Records in your private iCloud database are not visible to me in Apple's CloudKit developer tools.</li>
-  <li>Sync is automatic. Lingo has no switch to turn it off for a library that is set up to sync. It uses your iCloud storage, and it depends on your connection and on Apple's service.</li>
-  <li>A library created by an earlier version of Lingo, before iCloud sync was available, stays <strong>on your device only</strong> and is not uploaded. Lingo's Settings shows when sync is off for your library.</li>
-  <li>If you are not signed in to iCloud, your data stays on your device.</li>
-  <li>Your settings, the data for widgets and text waiting from the Share Extension are not synced.</li>
-</ul>
-<p>Lingo also receives silent background notifications from Apple's CloudKit service. These only tell the app that newer data is available in your iCloud, so it can update.</p>
-<h3>Settings stored on your device</h3>
-<p>Lingo stores a small number of preferences on your device, for example:</p>
-<ul>
-  <li>your interface language, appearance and highlighter color;</li>
-  <li>whether review reminders are on and at what time, and your pinned collections;</li>
-  <li>your pronunciation voice and practice timer choices;</li>
-  <li>an unfinished review or practice session, so you can resume it;</li>
-  <li>which starter suggestions you have dismissed;</li>
-  <li>the date of your last backup export, the last weekly recap you have seen, and whether you have finished the introduction.</li>
-</ul>
-<p>These preferences stay on your device. Lingo does not send them to me, except that a Send Feedback email you choose to send names the language Lingo shows, as described in Part 2. They are not included in the backups you export from Lingo.</p>
-<h3>Widgets</h3>
-<p>Lingo keeps a small file on your device for its widgets, whether or not you have added one. It holds your Word of the Day (with its meaning and example once you have practised it), your streak, how many cards are due and the first few of them, your learning totals, your newest weak point, and your language, highlighter color and time zone.</p>
-<p>The file sits in a private storage area shared only by Lingo, its widgets and its Share Extension. It is not synced, not included in the backups you export from Lingo, and not sent to me. Widgets show this text wherever you place them, such as your Home Screen, so anyone who can see your screen can read it. You can remove a widget at any time.</p>
-<h3>Saving text from other apps</h3>
-<p>If you choose Lingo in another app's share sheet, the Share Extension receives what that app shares and shows you the text before anything is saved. When you save, it keeps:</p>
-<ul>
-  <li>the text, up to 500 characters;</li>
-  <li>a meaning and an example, if you type them;</li>
-  <li>the time you saved it, and a suggested item type.</li>
-</ul>
-<p>Lingo does not keep the web address, the page title or the name of the app you shared from as separate details, and a link shared on its own is not saved. Some apps share a page title, or text that includes a link, as ordinary text. That text appears in the box like any other, and it is kept only if you save it.</p>
-<p>The text waits in a small file in the private storage area described above until you next open Lingo. It then becomes a draft, which syncs like your other drafts, and the file is removed. A file Lingo cannot read stays there until you uninstall Lingo.</p>
-<h3>Pronunciation</h3>
-<p>When you tap a pronunciation button, Lingo asks the voices installed on your device to read the text aloud. Lingo uses Apple's speech system for this, does not use your microphone, and does not send the text to me or to any server I operate. The voice you choose is stored as a preference on your device.</p>
-<h3>Review reminders</h3>
-<p>If you turn on review reminders, Lingo asks your permission to show notifications. Reminders are scheduled <strong>on your device</strong>, at the time you choose, on days when cards are ready for review. They contain general text and a count, such as "Time to review" and "3 cards are ready for review", not your saved content, and they are not sent through any server I operate. You can turn them off in Lingo or in your device's notification settings.</p>
-<h3>Backups you export</h3>
-<p>You can choose to export a backup of your library as a file and save it wherever you choose, for example in the Files app. You can also choose a backup file to import. A backup holds your library, drafts, edit history, reviews, study days and stamps as a plain, unencrypted file, so anyone who has the file can read it. Lingo does not upload these files anywhere; what happens to an exported file depends on where you save or share it.</p>
-<h3>Weekly recap</h3>
-<p>Lingo can show you a weekly recap. If you tap Share, Lingo draws an image on your device with the dates, the number of items added, reviews and newly mastered items, and a seven-day chart. It does not include your saved words. Your device's share sheet then lets you choose where to send or save it, and Lingo does not see what you choose.</p>
-<h3>Built-in catalog</h3>
-<p>Lingo includes a built-in catalog of learning content stored inside the app. Browsing and searching it happens on your device, and your searches are not sent anywhere. New catalog content arrives only with updates to the app.</p>
-<h3>Other software in Lingo</h3>
-<p>Apart from Apple's own system software, Lingo includes one third-party code library, GRDB, which reads the built-in catalog on your device. It does not collect information or use the network.</p>
-<h3>What Lingo does not do</h3>
-<p>Lingo does not:</p>
-<ul>
-  <li>ask for your name, email address or phone number;</li>
-  <li>use your location, contacts, photos, camera or microphone;</li>
-  <li>read your clipboard (it places text there only if you tap Copy after an email can't be opened);</li>
-  <li>open websites or load web content;</li>
-  <li>use advertising or advertising identifiers;</li>
-  <li>include third-party analytics, crash-reporting or tracking tools.</li>
-</ul>
-<p>Lingo itself does not send usage analytics to me. The only usage information I receive is what Apple shares through TestFlight, described below.</p>
-<p>Lingo writes technical error messages to your device's own log. It does not send these to me.</p>
-<h2>Part 2: Information I may receive</h2>
-<h3>TestFlight beta testing</h3>
-<p>If you test a beta version of Lingo through Apple's TestFlight, <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">Apple's TestFlight &amp; Privacy terms</a> apply.</p>
-<p><strong>Shared automatically.</strong> Apple automatically collects crash logs and usage information and shares them with me; testers cannot opt out of this. This can include, for example:</p>
-<ul>
-  <li>your device model and a device identifier, operating system version and language;</li>
-  <li>the version you have installed, and the number of installs, sessions and crashes;</li>
-  <li>crash logs.</li>
-</ul>
-<p><strong>Shared only if you choose.</strong> If you send feedback, Apple shares it with me. It may include screenshots and comments, and anything you choose to include in it, such as text you saved in Lingo. Apple also adds technical details with it, such as your time zone, carrier, connection type, battery level, free disk space and screen resolution.</p>
-<p><strong>Public-link testers are anonymous to me.</strong> If you joined the beta only through a public TestFlight link, you appear in my tester list without your name or email address. That stays true unless you choose to include identifying details yourself, for example in feedback, a screenshot or an email. If you were invited by email, Apple's TestFlight terms describe when your name and email may be shared with me.</p>
-<p><strong>How I use it.</strong> I use TestFlight information only to find and fix problems and to improve Lingo.</p>
-<p><strong>No sharing.</strong> I do not share raw TestFlight data with third parties, including external AI tools.</p>
-<p><strong>How long it is kept.</strong></p>
-<ul>
-  <li><strong>Apple's records:</strong> Apple keeps its own TestFlight records under Apple's terms. Apple states that it keeps feedback for one year, and may keep crash log and usage data until bugs are resolved.</li>
-  <li><strong>My copies:</strong> I keep any copies I make of TestFlight diagnostics and feedback for no longer than 12 months.</li>
-</ul>
-<h3>Send Feedback and Suggest Content</h3>
-<p>Both options in Lingo's Settings prepare an email to me in your own mail app. Lingo does not send anything itself: you can read and change the draft, and nothing is sent unless you send it from your mail app. Your mail provider handles the message.</p>
-<ul>
-  <li><strong>Send Feedback</strong> starts an email with Lingo's version and build, your iOS version, your device model, the language Lingo shows and whether you chose it, and your device's language and region. It adds no library content, logs, identifiers or screenshots.</li>
-  <li><strong>Suggest Content</strong> starts an email with the word or phrase, meaning and example you typed, and Lingo's version. Lingo does not keep the form after you leave it.</li>
-</ul>
-<p>If no mail app can open the draft, Lingo shows my address and offers to copy the text for you.</p>
-<h3>Email</h3>
-<p>If you email me, I receive your email address and anything you include in the message, such as screenshots or text from your library. I use it only to reply to you and to improve Lingo. I keep support emails for no longer than 12 months. If I add a suggested word to Lingo's built-in catalog, the word, meaning or example can stay in the catalog after the email is deleted.</p>
-<h2>Children</h2>
-<p>Lingo is a general learning app. It has no accounts and does not ask anyone for their name, age or contact details. If you believe a child has sent me personal information by email or through TestFlight feedback, contact me. I will delete the copies under my control.</p>
+<p class="effective">Effective date: <time datetime="2026-12-07">7 December 2026</time></p>
+<h2>Your library and backups</h2>
+<p>Your library and learning history are saved on your device. Libraries configured for iCloud also sync across devices using the same Apple Account, through your private iCloud database. The developer cannot access that database. iCloud is provided under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
+<p>Settings, widget data and files holding text shared from other apps are stored locally. Shared text follows your library’s storage rules once imported. Device backups may include this data.</p>
+<p>Lingo does not automatically send your library, catalog searches or pronunciation text to the developer. There are no ads or tracking, and personal information is not sold or used for advertising.</p>
+<p>You choose where to save or share backups and recap images. Lingo does not encrypt exported backup files: anyone with access to a copy can read it. Apps and storage services you choose handle those copies. Widgets may display saved content on your screen.</p>
+<h2>Support and crash reports</h2>
+<p>Send Feedback and Suggest Content open an email draft for you to review. If you send it, your email address, message and attachments reach the developer. Feedback drafts also include app and iOS versions, device model, language and region. Messages are used to answer requests and improve Lingo. Accepted suggestions may remain in the catalog after the email is deleted.</p>
+<p>If you enable Share With App Developers in iOS, Apple may provide crash reports and usage statistics to help improve Lingo. You can turn this off in Settings &gt; Privacy &amp; Security &gt; Analytics &amp; Improvements. See <a href="https://www.apple.com/legal/privacy/data/en/app-analytics/">Apple’s App Analytics &amp; Privacy notice</a>.</p>
+<p>Support messages and crash reports are not forwarded to other people or AI tools.</p>
 <h2>Deleting your data</h2>
-<p><strong>Inside Lingo.</strong> Deleting an item removes it from your library, with its review and edit history. If your library syncs with iCloud, the deletion also reaches your private iCloud copy and your other devices. To make sure the deletion reaches all of them, Lingo may keep a small deletion marker: an identifier, not the item's text. Your Word of the Day history can keep the same identifier.</p>
-<p>Some earlier text can stay in Lingo's hidden edit history, even though no screen shows it:</p>
-<ul>
-  <li>an edit made on a device that was offline, if it arrives after the item was deleted;</li>
-  <li>the names a deleted collection had;</li>
-  <li>the edit history of a deleted item, if you later import a backup made before you deleted it. The item itself does not come back.</li>
-</ul>
-<p>This hidden history syncs like your other data and is included in backups you export.</p>
-<p><strong>Uninstalling Lingo.</strong> Uninstalling removes the data stored on that device, including its settings, widget data and any text waiting from the Share Extension. It does <strong>not</strong> delete the copy in your private iCloud database. That copy stays in your iCloud until you delete it separately, and may be restored if you install Lingo again with the same Apple Account.</p>
-<p><strong>Deleting Lingo's iCloud data.</strong> You can manage the data stored in your iCloud from your device's iCloud storage settings. Apple explains this in <a href="https://support.apple.com/en-us/108922">Manage your iCloud storage on your Apple device</a>. If you need help removing Lingo's iCloud data, contact me.</p>
-<p><strong>Files you exported.</strong> Backup files and recap images you saved or sent are separate copies. Lingo cannot delete them, so you need to delete them where you keep them.</p>
-<p><strong>Information you sent me.</strong> I will honor requests to delete the copies of your emails, feedback or diagnostics that are under my control. Records that Apple keeps for TestFlight are held by Apple under Apple's terms, and I can only delete the copies I control.</p>
-<h2>Changes to this policy</h2>
-<p>If this policy changes, I will update this page and its effective date.</p>
-<h2>Contact</h2>
-<p>If you have questions about this policy, or want information you sent me deleted, contact Nawaf Alnuayri at <strong>nawafdev@icloud.com</strong>.</p>
+<p>Your library stays on your device and, where applicable, in iCloud until deleted. To delete it, go to Settings &gt; Danger Zone &gt; Delete Data…. Deletions sync when devices can connect. Deletion records and some older edit history may remain, sync and appear in backups.</p>
+<p>Uninstalling Lingo removes local app data, but not your private iCloud copy. Manage that copy in your device’s iCloud storage settings. Exported backups and shared files must be deleted wherever they are kept.</p>
+<p>Support messages and diagnostic copies held by the developer are deleted within 12 months. Apple sets its own retention periods.</p>
+<h2>GDPR and your privacy rights</h2>
+<p>For personal information held by the developer, the data controller is Nawaf.</p>
+<p>Where the GDPR applies, support messages and crash reports are processed on the basis of legitimate interests in providing support and fixing problems.</p>
+<p>Depending on applicable law, you may request access, correction, deletion or a portable copy of that information. You may also restrict or object to its use, withdraw consent where processing relies on it, or complain to a data protection authority. Send requests to the contact address below.</p>
+<h2>Contact and updates</h2>
+<p>For privacy questions, contact the app developer at <a href="mailto:nawafdev@icloud.com">nawafdev@icloud.com</a>.</p>
+<p>Changes to this policy will appear here with a new effective date.</p>
 </main>
+<footer class="page-footer" aria-label="Website privacy">
+<p class="footer-title">Website privacy</p>
+<p>This site is hosted on GitHub Pages, which logs IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<nav aria-label="Related page"><a href="./support/">Lingo Support</a></nav>
+</footer>
 </body>
 </html>
